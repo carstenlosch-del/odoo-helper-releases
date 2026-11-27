@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Odoo Helper</title>
+    <link>https://raw.githubusercontent.com/carstenlosch-del/odoo-helper-releases/main/appcast.xml</link>
+    <language>de</language>
+    <item>
+      <title>Version 0.2.0</title>
+      <pubDate>Fri, 27 Nov 2026 20:48:00 +0100</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Erste Version mit automatischen Updates</li><li>Auswertungen zu Umsatz, Lagerbestand, Beschaffung und Rechnungen</li><li>Preislisten, Exporte und Auftragserfassung</li><li>Fehlerbehebungen und Verbesserungen</li></ul>]]></description>
+      <enclosure url="https://github.com/carstenlosch-del/odoo-helper-releases/releases/download/v0.2.0/Odoo-Helper-0.2.0.zip" type="application/octet-stream" sparkle:edSignature="RdTKR8BEq1eyXf2vHUc8K12afvbRRsKwEMRWYkqXnDjXIaEwqibTFimd66X6nmeMDxnqWvq7aEHECTg9qdIZCg==" length="10566311" />
+    </item>
+  </channel>
+</rss>
